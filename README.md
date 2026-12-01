@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,ts,html,css,mysql,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,ts,html,css,mysql,postgres,git,github&theme=dark" />
 </p>
 
 <p align="center">
